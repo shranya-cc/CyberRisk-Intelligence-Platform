@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+*.key
+models/results.csv
+dashboard/hci4bd9Z9OjzX724VZuR85PEhmUocxEM5O8.txt
